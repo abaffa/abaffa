@@ -19,6 +19,7 @@ My name is Augusto Baffa and I'm a Lecturer and Researcher at PUC-Rio University
 - [PCBs can be ordered from PCBWAY](https://www.pcbway.com/project/member/shareproject/?bmbno=D36D79EA-DE8B-4D)
 
 ### 💬 Last hardware projects:
+- [Retrocomputing and Emulation Projects](RETROCOMPUTING.md)
 - [Baffa-6502 Homebrew MiniComputer](https://baffa-6502.baffasoft.com.br)
 - [Baffa-2 Homebrew MiniComputer](https://baffa-2.baffasoft.com.br)
 - [Baffa-1 Homebrew MiniComputer](https://baffa-1.baffasoft.com.br)

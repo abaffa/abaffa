@@ -1,9 +1,12 @@
 ### Hi there 👋
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/abaffa?label=%40abaffa&style=social)](https://twitter.com/abaffa) 
-[![Youtube Channel](https://img.shields.io/youtube/channel/subscribers/UCVk0gZJsmzxJF630XLXjFIw?style=social)](https://www.youtube.com/c/AugustoBaffa/featured)
+[![Instagram Follow](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/baffacomputers) 
+[![Youtube Channel](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/AugustoBaffa/featured)
+
 [![Google Scholar](https://img.shields.io/badge/GScholar--blue.svg)](https://scholar.google.com/citations?user=uZYBxBYAAAAJ&hl=en)
 [![Hackaday.io](https://img.shields.io/badge/Hackaday.io--blue.svg)](https://hackaday.io/projects/hacker/1168159)
+[![Retrocomputing](https://img.shields.io/badge/Retrocomputing-Hardware%20%26%20Software-orange)](RETROCOMPUTING.md)
+[![Emulation](https://img.shields.io/badge/Emulation-Computers%20%26%20Consoles-green)](RETROCOMPUTING.md)
 
 
 My name is Augusto Baffa and I'm a Lecturer and Researcher at PUC-Rio University (Rio de Janeiro, Brazil).
